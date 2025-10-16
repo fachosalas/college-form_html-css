@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="white-background">
+        <header>
+            <img src="img/centennial.png" id="bannerimage">
+        </header>
+        <main>
+            <h1>CENTENNIAL COLLEGE</h1>
+            <h2>Continuing Education Course / Instructor Evaluation</h2>
+            <p class="tab">Please read each statement carefully and consider each one individually. 
+                Use the <span>form option</span> to make your choice.</p>
+                <hr id="hr">
+            <form method="post">
+                <div class="tab">
+                    <label for="courseName">Course Name / Code</label>
+                    <input type="text" id="courseName" name="courseName">
+                </div>
+                <div class="tab">
+                    Semester: 
+                    <input type="radio" id="fall" name="semester" value="Fall">
+                    <label for="fall">Fall</label>
+                    <input type="radio" id="Winter" name="semester" value="Winter">
+                    <label for="winter">Winter</label>
+                    <input type="radio" id="spring/summer" name="semester" value="Spring/summer">
+                    <label for="spring/summer">Spring / summer</label>
+                </div>
+                <div class="tab">
+                    <label for="year">Year: </label>
+                    <input type="number" id="year" name="year" value="2023">
+                </div>
+                <div class="tab">
+                    <label for="instructorName">Instructor's Name: </label>
+                    <input type="text" id="instructorName" name="instructorName">
+                </div>
+
+                <fieldset class="margin-top">
+                    <legend class="subtitle">Instructor</legend>
+                    <p>How would you rate the instructor's <span>knowledge of the subject</span>?</p>
+                    <input type="radio" id="excellent" name="Knowledge" value="Excellent">
+                    <label for="excellent">Excellent</label>
+                    <input type="radio" id="good" name="Knowledge" value="Good">
+                    <label for="good">Good</label>
+                    <input type="radio" id="fair" name="Knowledge" value="Fair">
+                    <label for="fair">Fair</label>
+                    <input type="radio" id="notSatisfactory" name="Knowledge" value="NotSatisfactory">
+                    <label for="notSatisfactory">Not Satisfactory</label>
+
+                    <p>How would you rate the instructor's <span>helpfulness</span>?</p>
+                    <input type="radio" id="excellent" name="helpfulness" value="Excellent">
+                    <label for="excellent">Excellent</label>
+                    <input type="radio" id="good" name="helpfulness" value="Good">
+                    <label for="good">Good</label>
+                    <input type="radio" id="fair" name="helpfulness" value="Fair">
+                    <label for="fair">Fair</label>
+                    <input type="radio" id="notSatisfactory" name="helpfulness" value="NotSatisfactory">
+                    <label for="notSatisfactory">Not Satisfactory</label>
+
+                    <p>How would you rate the instructor's <span>courtesy and respect for all students</span>?</p>
+                    <input type="radio" id="excellent" name="courtesy" value="Excellent">
+                    <label for="excellent">Excellent</label>
+                    <input type="radio" id="good" name="courtesy" value="Good">
+                    <label for="good">Good</label>
+                    <input type="radio" id="fair" name="courtesy" value="Fair">
+                    <label for="fair">Fair</label>
+                    <input type="radio" id="notSatisfactory" name="courtesy" value="NotSatisfactory">
+                    <label for="notSatisfactory">Not Satisfactory</label>
+
+                    <p>How would you rate the instructor's <span>communication skills</span>?</p>
+                    <input type="radio" id="excellent" name="communication" value="Excellent">
+                    <label for="excellent">Excellent</label>
+                    <input type="radio" id="good" name="communication" value="Good">
+                    <label for="good">Good</label>
+                    <input type="radio" id="fair" name="communication" value="Fair">
+                    <label for="fair">Fair</label>
+                    <input type="radio" id="notSatisfactory" name="communication" value="NotSatisfactory">
+                    <label for="notSatisfactory">Not Satisfactory</label>
+
+                    <p>How would you rate the instructor's <span>overall performance</span>?</p>
+                    <input type="radio" id="excellent" name="performance" value="Excellent">
+                    <label for="excellent">Excellent</label>
+                    <input type="radio" id="good" name="performance" value="Good">
+                    <label for="good">Good</label>
+                    <input type="radio" id="fair" name="performance" value="Fair">
+                    <label for="fair">Fair</label>
+                    <input type="radio" id="notSatisfactory" name="performance" value="NotSatisfactory">
+                    <label for="notSatisfactory">Not Satisfactory</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend class="subtitle">Course</legend>
+                    <p><label for="coursematerials">How would you rate the <span>course materials</span>?</label>
+                    <input list="materials" name="coursematerials" id="coursematerials">
+                    <datalist id="materials">
+                        <option value="Excellent">Excellent</option>
+                        <option value="Good">Good</option>
+                        <option value="Fair">Fair</option>
+                        <option value="Not Satisfactory">Not Satisfactory</option>
+                    </datalist></p>
+
+                    <p><label for="courseexpectations">How much did this course meet your <span>expectations</span>?</label>
+                    <input list="expectations" name="courseexpectations" id="courseexpectations">
+                    <datalist id="expectations">
+                        <option value="Excellent">Excellent</option>
+                        <option value="Good">Good</option>
+                        <option value="Fair">Fair</option>
+                        <option value="Not Satisfactory">Not Satisfactory</option>
+                    </datalist></p>
+
+                    <p><label for="courseoverall">How would you rate this course <span>overall</span>?</label>
+                    <input list="overall" name="courseoverall" id="courseoverall">
+                    <datalist id="overall">
+                        <option value="Excellent">Excellent</option>
+                        <option value="Good">Good</option>
+                        <option value="Fair">Fair</option>
+                        <option value="Not Satisfactory">Not Satisfactory</option>
+                    </datalist></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend class="subtitle">General Information</legend>
+                        <div class="margin-top">
+                            <label for="courseoutline">Was the <span>course outline</span> reviewed/explained at the beginning of your course?</label>
+                            <input list="outline" name="courseoutline" id="courseoutline">
+                            <datalist id="outline">
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                                <option value="Not Sure">Not Sure</option>
+                            </datalist>
+                        </div>
+                        <div  class="margin-top">
+                            <label for="courserecomend">Would you <span>recommend</span> this course to a friend with the same interests?</label>
+                            <input list="recomend" name="courserecomend" id="courserecomend">
+                            <datalist id="recomend">
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                                <option value="Not Sure">Not Sure</option>
+                            </datalist>
+                        </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend class="subtitle">Other Comments</legend>
+                        <div class="margin-top">
+                            <label for="bestthing">What is the <span>best thing</span> about this course?</label>
+                            <input type="text" id="bestthing" name="bestthing">
+                        </div>
+                        <div class="margin-top">    
+                            <label for="improve">How could we <span>improve</span> this course?</label>
+                            <input type="text" id="improve" name="improve">
+                        </div>
+                        <div>
+                            <p><label for="comments">Other Comments:</label></p>
+                            <textarea id="comments" name="comments" rows="4" cols="80" 
+                            placeholder="Please enter any other comment you may have here"></textarea>
+                        </div>
+                </fieldset>
+
+                <div class="tab">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+            </form>
+        </main>
+        <footer>
+            Thank you! We pay attention to your feedback!
+            <p>Web : <a href="www.centennialcollege.ca/continuing_education">www.centennialcollege.ca/continuing_education</a>
+            Email: <a href="continuingeducation@centennialcollege.ca">continuingeducation@centennialcollege.ca</a>
+            </p>
+        </footer>
+    </div>    
+</body>
+</html>
